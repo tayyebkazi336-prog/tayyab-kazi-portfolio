@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Tayyab Kazi</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #0b1120; color: #e2e8f0; }
+    nav { background: #020617; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    nav a { color: #94a3b8; text-decoration: none; margin-left: 15px; font-size: 14px; }
+    nav a:hover { color: #38bdf8; }
+    .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    .profile { display: flex; gap: 25px; align-items: center; flex-wrap: wrap; background: #1e293b; padding: 25px; border-radius: 10px; margin-bottom: 30px; }
+    .profile img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid #38bdf8; }
+    .links a { display: inline-block; margin-top: 10px; margin-right: 10px; padding: 8px 14px; background: #38bdf8; color: #020617; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 13px; }
+    .project-list { display: grid; gap: 15px; }
+    .proj { background: #1e293b; padding: 16px; border-radius: 8px; border-left: 4px solid #38bdf8; }
+    .proj a { color: #38bdf8; text-decoration: none; font-size: 14px; }
+    footer { text-align: center; padding: 20px; color: #64748b; font-size: 13px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <strong>Tayyab Kazi Portfolio</strong>
+    <div>
+      <a href="#projects">Projects</a>
+      <a href="index.html">Main Hub</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="profile">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&q=80" alt="Tayyab Kazi">
+      <div>
+        <h1>Tayyab Kazi</h1>
+        <p style="color:#94a3b8; margin-top:6px;">Web Developer &amp; Student | HTML, CSS, JavaScript, PHP &amp; MySQL</p>
+        <div class="links">
+          <a href="https://tayyebkazi336-prog.github.io/tayyab-kazi-portfolio/" target="_blank">Live Portfolio</a>
+          <a href="https://github.com/tayyebkazi336-prog/TAYYAB-KAZI" target="_blank">GitHub Repo</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="projects" style="margin-bottom:15px;">Featured Projects</h2>
+    <div class="project-list">
+      <div class="proj">
+        <h3>VaxCare Vaccination System (Black &amp; Red)</h3>
+        <p style="color:#94a3b8; font-size:14px;">Hospital reception, child booking, schedule table &amp; login.</p>
+        <a href="vaxcare.html">Open Local Page &rarr;</a>
+      </div>
+      <div class="proj">
+        <h3>Suzuki Cars Showcase</h3>
+        <p style="color:#94a3b8; font-size:14px;">Interactive model catalog with search and category filters.</p>
+        <a href="car.html">Open Local Page &rarr;</a>
+      </div>
+      <div class="proj">
+        <h3>Siemens MAG 8000 Water Meter</h3>
+        <p style="color:#94a3b8; font-size:14px;">1&quot;, 2&quot;, 3&quot; water meters showcase and billing calculator.</p>
+        <a href="water-meter.html">Open Local Page &rarr;</a>
+      </div>
+      <div class="proj">
+        <h3>Dollar &amp; Mercury Stationery Store</h3>
+        <p style="color:#94a3b8; font-size:14px;">Filterable stationery catalog with cart counter.</p>
+        <a href="stationery.html">Open Local Page &rarr;</a>
+      </div>
+      <div class="proj">
+        <h3>Blush &amp; Bloom (Rose Parlour)</h3>
+        <p style="color:#94a3b8; font-size:14px;">Beauty salon services, pricing, and booking form.</p>
+        <a href="blush-bloom.html">Open Local Page &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Tayyab Kazi</p>
+  </footer>
+
+</body>
+</html>
